@@ -1,0 +1,71 @@
+---
+title: "ITP-W09-Shopify Store - Assignment 7 - GA4 Setup and Shopify Integration"
+author: "Kayla Cortez"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+# Deliverables 
+
+1. GA4 property or web stream evidence
+Include a screenshot of your GA4 property, web stream, or measurement ID.
+
+
+![](ID.png)
+
+2. Shopify connection evidence
+Include a screenshot showing your attempt to connect Shopify to GA4. This may involve the Google & YouTube app, customer events, pixels, theme code, or other instructor-approved setup method.
+
+3. Analytics evidence
+Include one of the following:
+
+- GA4 real-time report screenshot
+
+![](Realtime.png)
+
+- GA4 DebugView screenshot
+
+![](DebugView.png)
+
+- Web stream data collection evidence
+
+![](webdata.png)
+
+- Shopify analytics screenshot
+
+![](ShopifyAnalytics.png)
+
+- Written explanation of why data is not yet visible
+
+When it comes to GA4 it takes roughly 48 hours to track customer behavior. The only visible data tracking is current users that are viewing each page. 
+
+4. Technical issue documentation
+If you experienced problems, briefly explain what happened and what you tried.
+
+The only technical problem that was faces was adding the google tag to shopify, it was difficult to find GA4 setup only. However, connection with shopify went smoothly after locating it.
+
+5. CPP Farm Store analytics reflection
+Write one paragraph explaining what types of customer behavior CPP Farm Store could track using GA4 or Shopify analytics.
+
+CPP Farm Store can use both shopify analytics and GA4. Shopify analytics have an easy navigation and can provide SQL queries already inputted for your, if you want to measure a specific customer behavior. For example:
+
+![](Metric.png)
+
+![](SQL.png)
+
+As recommended before some KPI's to look out for is page view, traffic source, form start, form submission, and device type. Both shopify and GA4 can provide that. I would recommend the client to use shopify since it is already preset, however, to have more control GA4 will be more beneficial. This is because it can be connected to Google Cloud to utilize BigQuery and LookerStudio to provide visualization. It has a smoother integration, they can stick with the shopify then download it to import to Looker Studio for visualization. We want to see if the customers are navigating and are having a smooth path to the form and are completing them. If there is any drop off at any point such as form viewed and form started but not submitted. This means that we might have to revisit the form and revise it. Asking ourselves, how long does the form take, are the questions to complex, and is it clear. This can help with creating a frictionless path from start to finish.
+
+
+# Appendix
+
+[Clickable Link Github]()
+
+[Clickable Link Github Repo]()
